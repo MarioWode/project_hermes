@@ -1,0 +1,18 @@
+# LangGraph核心 (Python 3.8兼容版本)
+langgraph==0.0.8
+langchain-core<0.2.0,>=0.1.8
+
+# 配置管理
+pyyaml>=6.0
+pydantic>=2.0
+
+# 工具依赖
+jinja2>=3.1.0
+
+# 可选：真LLM调用（Mock阶段不需要）
+# openai>=1.0.0
+# langchain-openai>=0.1.0
+
+# 开发工具
+pytest>=7.0
+pytest-asyncio>=0.21.0

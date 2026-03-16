@@ -1,0 +1,74 @@
+{
+  "status": "completed",
+  "s1_requirement_analysis": {
+    "page_name": "贷款申请表",
+    "page_type": "form",
+    "description": "标准个人贷款申请页面",
+    "target_user": "个人客户",
+    "sections": [
+      {
+        "title": "个人信息",
+        "fields": [
+          {
+            "name": "customer_name",
+            "label": "姓名",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "phone",
+            "label": "手机号码",
+            "type": "tel",
+            "required": true
+          },
+          {
+            "name": "id_card",
+            "label": "身份证号",
+            "type": "text",
+            "required": true
+          }
+        ]
+      },
+      {
+        "title": "贷款信息",
+        "fields": [
+          {
+            "name": "loan_amount",
+            "label": "贷款金额",
+            "type": "number",
+            "required": true,
+            "unit": "元"
+          },
+          {
+            "name": "loan_term",
+            "label": "贷款期限",
+            "type": "select",
+            "required": true,
+            "options": [
+              "12期",
+              "24期",
+              "36期"
+            ]
+          }
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "type": "submit",
+        "label": "提交申请",
+        "primary": true
+      }
+    ],
+    "raw_requirement": "创建一个贷款申请表",
+    "parsed_at": "2026-03-16T00:00:00Z",
+    "confidence": 0.8950107421947442
+  },
+  "s1_review_count": 1,
+  "output_files": [
+    "贷款申请表.vue",
+    "贷款申请表.css",
+    "贷款申请表.types.ts"
+  ],
+  "error_message": null
+}

@@ -1,0 +1,40 @@
+# Project Hermes 配置文件
+
+project:
+  name: "Project Hermes"
+  version: "0.1.0"
+  mode: "mock"  # mock | production
+
+# LangGraph配置
+graph:
+  max_iterations: 5
+  target_score: 0.9
+  checkpoint_dir: "./output/checkpoints"
+
+# System 1配置
+system1:
+  requirement_analyzer:
+    mock_output: "default_requirement.json"
+  design_spec_generator:
+    mock_output: "default_spec.json"
+  human_review:
+    enabled: true
+    max_reviews: 3
+    auto_confirm_after: 3  # 超过次数自动确认
+
+# System 2配置
+system2:
+  code_generator:
+    framework: "vue3"  # vue2 | vue3 | react
+    component_library: "element-plus"  # element-plus | ant-design-vue
+    template_dir: "./templates"
+  validation:
+    enabled: false  # Mock阶段关闭
+    screenshot: false
+    visual_compare: false
+
+# 日志配置
+logging:
+  level: "INFO"
+  file: "./output/logs/app.log"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
